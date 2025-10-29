@@ -4,6 +4,7 @@
 #include <iostream>
 #include <optional>
 #include "IDictionary.hpp"
+#include <functional>
 
 template <class K, class V>
 class HashTable: public IDictionary<K, V> {

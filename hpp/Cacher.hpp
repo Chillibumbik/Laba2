@@ -17,6 +17,7 @@ public:
     void Put(const Key& key, const Value& value) override;
     bool Contains(const Key& key) const override;
     void PrintCache() const override;
+    friend std::ostream& operator<<(std::ostream& os, const AlphabetIndex<K, V>& ai);
 };
 
 template<typename Key, typename Value>
@@ -62,4 +63,13 @@ void HTCache<Key, Value>::PrintCache() const {
         std::cout << key << ": " << value << std::endl;
     }
 }
+
+template<typename K, typename V>
+std::ostream& operator<<(std::ostream& os, const HTCache<K, V>& cache) {
+    for (const auto& [key, value] : cache.usageOrder) {
+        os << key << ": " << value << std::endl;
+    }
+    return os;
+}
+
 
