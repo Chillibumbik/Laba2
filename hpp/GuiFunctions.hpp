@@ -12,7 +12,7 @@
 #include "HeavyDB.hpp"
 #include "Errors.hpp"
 
-// Глобальные экземпляры для GUI (можно сделать синглтонами или передавать через параметры)
+// Глобальные экземпляры для GUI 
 template <typename K, typename V>
 class DatabaseManager {
 private:
